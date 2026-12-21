@@ -14,7 +14,7 @@
 
 ## 📂 Projects
 
-- 📱 **EduBridge:** school app for parents and teachers with attendance, homework and announcements (Flutter, Firebase)
+- 📱 **[EduBridge](https://github.com/Mahad745/EduBridge):** school app for parents and teachers with attendance, homework and announcements (Flutter, Firebase)
 - 👥 **CampusConnect:** student community app (Flutter, Firebase Realtime Database)
 - 📚 **Library Management System:** web app with login, search and book records (PHP, MySQL, Bootstrap)
 - 🌐 **[Portfolio website](https://github.com/Mahad745/Myprotfolio):** HTML, CSS and JavaScript
